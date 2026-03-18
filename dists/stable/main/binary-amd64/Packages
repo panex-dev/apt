@@ -1,0 +1,17 @@
+Package: panex
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Panex <hello@panex.dev>
+Installed-Size: 21051
+Filename: pool/main/p/panex/panex_0.1.0_amd64.deb
+Size: 12044722
+MD5sum: cb635f26593ec455a71fa92a570739ab
+SHA1: 3255878ba0815513373e329f0286a28ff814449b
+SHA256: c2b9d4a63594412953afdb6d3d195ba84e160e74a227fad403710912f862f26b
+Section: devel
+Priority: optional
+Homepage: https://github.com/panex-dev/panex
+Description: Development runtime for Chrome extensions
+ Panex is a development runtime for Chrome extensions that lets you
+ save, inspect, and replay extension behavior across contexts.
+

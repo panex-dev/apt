@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 18 Mar 2026 17:50:13 +0000
+Description: Panex APT repository
+Label: Panex
+Origin: Panex
+Suite: stable
+MD5Sum:
+ ca328c7e987182ab66396ff0910200f1              174 Release
+ d1b3fe2f97d8420bfb0fd4bfe3c644f7              600 main/binary-amd64/Packages
+ c6181e4b3fde6f874e9519264cba6298              421 main/binary-amd64/Packages.gz
+ 5f9f269f1bb3cfd7631fb794403f0915              600 main/binary-arm64/Packages
+ 57d8112fea5a67f4203e6926c7dd8bf7              423 main/binary-arm64/Packages.gz
+SHA1:
+ 3632a9baf233d6a053464814ef37b8b3345b4b5d              174 Release
+ e66fbfb8dc954e9b6933bab39dafc3fefff3621a              600 main/binary-amd64/Packages
+ 63cf7cc325fae95e4db8fcc0b85717e01ec62c8a              421 main/binary-amd64/Packages.gz
+ 94b70fb0afe36f6c6de87dd0fe9387ae2e688663              600 main/binary-arm64/Packages
+ cbfcaf13e34fa7608f04251962252dd277af75e8              423 main/binary-arm64/Packages.gz
+SHA256:
+ 623b6c3ff537f1c9fa1a5664a6fea07810cfad19b18bc4ac3baa9f9d96be9e0b              174 Release
+ 9ec63496561829cec482acbce217ff93c1bd89ee4aef24fd6d1c65688b74d999              600 main/binary-amd64/Packages
+ de06550f1923980a11e5e1fdfa59a1e006de18aca662e21d2ad2117ae2dafa91              421 main/binary-amd64/Packages.gz
+ 0178ee6adb15e1d686ca767874dc3c2f97c60d6587990c83004627a8be5b6b15              600 main/binary-arm64/Packages
+ 9831f19e488a4f641e5aace8aa1feaf017c724b822358712c8300b02169a04c1              423 main/binary-arm64/Packages.gz
+SHA512:
+ 15c46481eb980dc7c99655857accfb9acb1243598a6cd41e35e31f4bb4384b1d3bbe4b8639f8b3f627359cda60fd3f9361f3724907afe53a84d0551e8e8122c3              174 Release
+ 883b119d6c6dc12a5465edf10db6b05d785ed1a2dae5b9eed06a31ba8bcc60c8e1e0da6e9fb1515939e23de70d2a878a56241d2f2eb9e19e754698a10005ce26              600 main/binary-amd64/Packages
+ 25d65e7d10209c33f1d68ffba2e231da1c5f54cae7137696cfb55f3dc296ac2cd77ab474334acafc7c81ab75a4cdb1cc523e3ada51c0bf678d97c3082b68ab0b              421 main/binary-amd64/Packages.gz
+ 663ffc589364ee8ea02b5ca80501cef0421df2c67b9e9cbe0b6dcf85016e1992e9cebcf0b7d9b32b7a3ce0d51b93e35896a36282153fce5d662e1ca8a288e6cb              600 main/binary-arm64/Packages
+ e8ab4fdecea4bf7f5a1795f02cb7ea30894af3cb5aff4c4b78cb7a85cd5b13bd06a96f8ecd9cb3247210e26f02b96923ace3a7e15d87b4cb9af4d8d5faa0adeb              423 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEERixG9jubmUgVFGzoMIGKlCcrc0UFAmm65dYACgkQMIGKlCcr
+c0WUHQ//XD1XCs29Q2GEPO5WGXeOYb5ZwDuCv7jLbGsTngckcQDyTxtVZU9rUGdP
+WAEJ1b/ayrYNudaWm9GkMgdyYpKnG/2DfOR7ZngV8uobis1uDp7jxLkCafI4r39E
+QOv5ruoagrQVMOeo5SyYSvMsAQ5tdckT9gznJbhiCr7i+5sukXYovvpvUhMxO7c0
+Hktwkeb7fko8hFeNT+SAkox/x2V8wJnZoH2pXGt+WhZZOVc0pmTHd5vALSbjsuvk
+jRnVDo73I6u7Fb58HfMLx402dhLg3SmwMDbqvCf12ljMemXuH9QdmCWQS6iPBK5O
+rgPOzrCtlLiuK0ptwxPAafVpe62l1auN+dBoSuxIHcCOv8l5AdIp5eqPyOx7JISo
+pSUIspBOSlL0Z+VLLjFtAkux3xZlJN2S/KVc9bGZa7609ex3oaXIxHeEdxhBBnQP
+UG/ydlBzyduGmeinIj77mfjHOHpYxRt22lfjqKevU0mHR2NHeZ+cYXKcG6kfXOMq
+xXHQMY5DlnML1ilpI42kfqPmBXdZr5s5nb6gAHJOT6wSJDf/SyAgtDxYtblZT9kD
+31VpMSNdYN6ZZDi/LjsjQgEenZbVnzWdpQr8OqgT+iM5bQphiq99Rwn7w26Y5aAz
+tOSfHwx5kDGYOwLxaM+0cZRFVzsd3p7ghgaZhazk/87fVXdckgg=
+=zkKw
+-----END PGP SIGNATURE-----
